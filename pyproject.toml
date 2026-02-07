@@ -1,5 +1,5 @@
 [project]
-name = "langconnect-client"
+name = "iflow-mcp_teddynote-lab-langconnect-client"
 version = "0.0.1"
 description = "LangConnect Client: GUI interface for managing knowledge bases and connected to RAG service"
 readme = "README.md"
